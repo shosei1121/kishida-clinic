@@ -1,0 +1,47 @@
+.booking-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: 0 4px 20px rgba(46,125,50,0.4);
+  transition: all var(--transition);
+  animation: pulse 2s infinite;
+}
+
+.booking-btn:hover {
+  background: var(--primary-dark);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+.booking-btn__text {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 20px rgba(46,125,50,0.4); }
+  50% { box-shadow: 0 4px 30px rgba(46,125,50,0.6); }
+}
+
+@media (min-width: 769px) {
+  .booking-btn {
+    width: 80px;
+    height: 80px;
+  }
+
+  .booking-btn__text {
+    font-size: 0.7rem;
+  }
+}
